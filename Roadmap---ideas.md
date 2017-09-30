@@ -1,0 +1,73 @@
+This page contains a list of ideas and suggestions for future development of the Possumwood project.
+
+## Possumwood application
+
+### Core system
+- [x] Undo framework (using native Qt functionality)
+- [x] Error handling
+  - [x] Return status for each node (returned by compute())
+  - [x] Visual representation of erroring nodes
+  - [x] Exception handling + tests
+  - [x] Add OpenMesh error handling
+- [ ] Parallel evaluation (possibly using TBB Flow Graph)
+- [x] Recompute on disconnect (as a flag - needs introduction of flags)
+- [x] Type traits
+  - colours for datatypes
+  - explicit "saveable" flag, linked to disconnect signal
+  - readable type string, to be shown in a tooltip
+- [ ] Interval attribute type
+- [ ] Deployment
+  - [ ] Windows (AppVeyor)
+  - [ ] Linux (Travis CI)
+  
+
+### Testing
+- [ ] Add working examples for all nodes
+- [ ] Setup a regression testing framework, based on examples
+
+### Rendering
+- [x] Refactoring of the OpenGL rendering as a "renderable" object
+- [ ] Render modes as a dropdown in viewport
+- [ ] OpenSceneGraph
+- [ ] Lighting model / shaders (Disney model?)
+- [ ] Bounding boxes, returned by all render calls, to allow centering
+- [ ] Viewport centering
+- [ ] Shadertoy-like fragment shaders, for drawing "background" or objects in the scene (returns x,y colour + depth)
+
+### UI
+- [x] Timeline support
+- [ ] Viewport interaction (OSG?)
+- [ ] Improve node connection / movement (only connect by dragging from squares)
+- [ ] Add "minimized" mode for the graph display (to save space in the graph)
+- [ ] Auto reorganization of the graph nodes
+- [ ] Ordering of properties in the tree view (partial ordering based on the "order" in the graph?)
+- [x] TAB menu with search (same as Maya or Houdini)
+- [ ] Clear log button
+
+## Plugins
+
+### Maths expressions
+- [ ] Cparse?
+  - unary/binary/ternary operators?
+  - generic - add_variable/extract_variable/compute
+- [ ] Python using boost::python?
+
+### OpenMesh
+- [ ] Progressive meshes support + slider to test them
+- [x] Loading an .x file into *series* of meshes
+
+### Animation
+- [x] Setup a plugin and a semi-separate library (static?)
+- [x] Loading of BVH files
+- [x] Skinning of meshes
+- [x] Retargetting + remapping of animations
+- [ ] Rigid skinning assignment (for "eyes" meshes of ishtarian proog model)
+- [ ] Nonlinear animation editor 
+- [ ] Root bone instantiation (multiple methods + filtering?)
+
+## Docs
+- [ ] New README
+- [ ] A simple Youtube video introducing the thing
+- [ ] Reorganize example files + add *licenses*
+- [ ] Reorganize examples
+- [ ] Rename and reorganize all nodes
