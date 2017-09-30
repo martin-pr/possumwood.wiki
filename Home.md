@@ -1,1 +1,1 @@
-Possumwood wiki front page test.
+Welcome to Possumwood Wiki pages. At the moment, there is not much here - please feel free to contribute!
