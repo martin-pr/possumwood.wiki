@@ -66,8 +66,8 @@ This page contains a list of ideas and suggestions for future development of the
 - [ ] Root bone instantiation (multiple methods + filtering?)
 
 ## Docs
-- [ ] New README
+- [x] New README
 - [ ] A simple Youtube video introducing the thing
-- [ ] Reorganize example files + add *licenses*
-- [ ] Reorganize examples
-- [ ] Rename and reorganize all nodes
+- [x] Reorganize example files + add *licenses*
+- [x] Reorganize examples
+- [x] Rename and reorganize all nodes
