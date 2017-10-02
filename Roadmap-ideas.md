@@ -9,6 +9,7 @@ This page contains a list of ideas and suggestions for future development of the
   - [x] Visual representation of erroring nodes
   - [x] Exception handling + tests
   - [x] Add OpenMesh error handling
+  - [ ] Node errors visualised in the error log only if a node is selected
 - [ ] Parallel evaluation (possibly using TBB Flow Graph)
 - [x] Recompute on disconnect (as a flag - needs introduction of flags)
 - [x] Type traits
