@@ -66,6 +66,11 @@ This page contains a list of ideas and suggestions for future development of the
 - [ ] Nonlinear animation editor 
 - [ ] Root bone instantiation (multiple methods + filtering?)
 
+### Shaders
+- [x] Simple "background shader" setup (similar to ShaderToy)
+- [x] Ground shader
+- [ ] Simple GPU-rendered CSG (?)
+
 ## Docs
 - [x] New README
 - [ ] A simple Youtube video introducing the thing
