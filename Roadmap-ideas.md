@@ -70,6 +70,16 @@ This page contains a list of ideas and suggestions for future development of the
 - [x] Simple "background shader" setup (similar to ShaderToy)
 - [x] Ground shader
 - [ ] Simple GPU-rendered CSG (?)
+- [ ] Separate attribute types:
+  - vertex attributes (i.e., points + geom + stuff)
+  - uniform attributes
+  - texture attributes
+- [ ] Dropdown for selecting GL version
+- [ ] "Attributes" datatype, passed through the graph
+- [ ] UI to show what attributes are available in shader editor
+- [ ] Compositing shader framework
+  - refactor drawing code
+  - support for compositing shaders - screen-space ambient occlusion
 
 ## Docs
 - [x] New README
