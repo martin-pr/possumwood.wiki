@@ -33,7 +33,7 @@ This page contains a list of ideas and suggestions for future development of the
 - [ ] Lighting model / shaders (Disney model?)
 - [ ] Bounding boxes, returned by all render calls, to allow centering
 - [ ] Viewport centering
-- [ ] Shadertoy-like fragment shaders, for drawing "background" or objects in the scene (returns x,y colour + depth)
+- [x] Shadertoy-like fragment shaders, for drawing "background" or objects in the scene (returns x,y colour + depth)
 
 ### UI
 - [x] Timeline support
@@ -83,7 +83,7 @@ This page contains a list of ideas and suggestions for future development of the
 - [ ] Compositing shader framework
   - refactor drawing code
   - support for compositing shaders - screen-space ambient occlusion
-- [ ] Port shaders to GL 3.x to support older GPUs
+- [x] Port shaders to GL 3.x to support older GPUs
 
 ## Docs
 - [x] New README
