@@ -57,6 +57,9 @@ This page contains a list of ideas and suggestions for future development of the
 - [ ] Progressive meshes support + slider to test them
 - [x] Loading an .x file into *series* of meshes
 
+### CGAL
+- [ ] Feasibility of replacing OpenMesh with CGAL?
+
 ### Animation
 - [x] Setup a plugin and a semi-separate library (static?)
 - [x] Loading of BVH files
@@ -70,7 +73,7 @@ This page contains a list of ideas and suggestions for future development of the
 - [x] Simple "background shader" setup (similar to ShaderToy)
 - [x] Ground shader
 - [ ] Simple GPU-rendered CSG (?)
-- [ ] Separate attribute types:
+- [x] Separate attribute types:
   - vertex attributes (i.e., points + geom + stuff)
   - uniform attributes
   - texture attributes
@@ -80,6 +83,7 @@ This page contains a list of ideas and suggestions for future development of the
 - [ ] Compositing shader framework
   - refactor drawing code
   - support for compositing shaders - screen-space ambient occlusion
+- [ ] Port shaders to GL 3.x to support older GPUs
 
 ## Docs
 - [x] New README
