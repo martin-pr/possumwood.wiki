@@ -84,7 +84,7 @@ This page contains a list of ideas and suggestions for future development of the
   - refactor drawing code
   - support for compositing shaders - screen-space ambient occlusion
 - [x] Port shaders to GL 3.x to support older GPUs
-- [ ] Display accessible parameters as type-based UI
+- [x] Display accessible parameters as type-based UI
   - VBO objects, names and types
   - Uniforms
   - Vertex shader outputs
