@@ -89,6 +89,13 @@ This page contains a list of ideas and suggestions for future development of the
   - Uniforms
   - Vertex shader outputs
 
+### Points
+- [ ] Simple generic point attrs representation
+- [ ] CGAL -> Points -> CGAL
+- [ ] Skeleton -> Points -> Skeleton
+- [ ] PCA
+- [ ] Pointcloud rendering
+
 ## Docs
 - [x] New README
 - [ ] A simple Youtube video introducing the thing
