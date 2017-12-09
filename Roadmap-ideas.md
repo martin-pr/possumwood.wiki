@@ -20,7 +20,9 @@ This page contains a list of ideas and suggestions for future development of the
 - [ ] Deployment
   - [ ] Windows (AppVeyor)
   - [ ] Linux (Travis CI)
-  
+- [ ] Node grouping using "containers" + collapsing (just a UI-side feature, no impact on evaluation, for now)
+- [ ] Predefined setups using "toolbars" (+ toolbar groups) - instantiates a set of nodes (group?); might be user-definable?
+- [ ] Parallel evaluation of nodes
 
 ### Testing
 - [ ] Add working examples for all nodes
