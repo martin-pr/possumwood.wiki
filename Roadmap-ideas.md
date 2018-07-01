@@ -53,6 +53,7 @@ This page contains a list of ideas and suggestions for future development of the
 - [ ] Cparse?
   - unary/binary/ternary operators?
   - generic - add_variable/extract_variable/compute
+  - generate 3D objects (manifolds) by sampling a 2D function + examples
 - [ ] Python using boost::python?
 
 ### OpenMesh
@@ -90,6 +91,7 @@ This page contains a list of ideas and suggestions for future development of the
   - VBO objects, names and types
   - Uniforms
   - Vertex shader outputs
+[ ] Lightfields display
 
 ### Points
 - [ ] Simple generic point attrs representation
