@@ -1,5 +1,3 @@
-# Basics of GLSL in Possumwood
-
 This tutorial introduces basic concepts of [OpenGL](https://en.wikipedia.org/wiki/OpenGL) drawing in Possumwood.
 
 The OpenGL rendering implementation closely mirrors the OpenGL 4 API concepts of a [VBO](https://www.khronos.org/opengl/wiki/Vertex_Specification#Vertex_Buffer_Object), [vertex shader](https://www.khronos.org/opengl/wiki/Vertex_Shader), [fragment shader](https://www.khronos.org/opengl/wiki/Fragment_Shader) and a [program object](https://www.khronos.org/opengl/wiki/GLSL_Object#Program_objects), while translating them to a node graph. The basic nodes are `draw` node executing the rendering, `vertex shader` and `fragment shader` nodes implementing shader compilation, the `program` node performing linking and finally a `vertex data` source, in our case a source converting a `polymesh` instance.
