@@ -4,7 +4,7 @@ Wiki pages for Possumwood are intended primarilly for tutorials and code example
 
 # Tutorials
 
-## [GLSL Turntable](opengl_01_basics)
+## [GLSL Turntable](Basics-of-GLSL-in-Possumwood)
 
 <img src="opengl_01_basics.gif" align="right" width="150">
 
