@@ -1,3 +1,3 @@
 **OpenGL Tutorials**
 
-- [GLSL Turntable](opengl_01_basics)
+- [GLSL Turntable](Basics-of-GLSL-in-Possumwood)
