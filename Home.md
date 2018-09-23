@@ -1,15 +1,12 @@
 Welcome to the Possumwood wiki pages!
 
-**Possumwood** is a dependency graph-based procedural 3D authoring tool, in concept not dissimilar to popular 3D packages like [Houdini](https://www.sidefx.com/products/houdini-fx/). It is intended primarily as a sandbox for popular 3D libraries, to allow experimenting with their parameters and functionality.
+Wiki pages for Possumwood are intended primarilly for tutorials and code examples. Please feel free to contribute!
 
-## Plugins
-The functional nodes are contained in a number of plugins, automatically loaded on application start.
+# Tutorials
 
-### Anim
-Animation allows to load simple .x skinned models, animations in .bvh and .amc/.asf format, and a number of simple manipulations with them.
+## [GLSL Turntable](opengl_01_basics.md)
 
-### OpenMesh
-OpenMesh plugin exposes the openmesh functionality in a set of nodes.
+<img src="opengl_01_basics.gif" align="right" width="150">
 
-### Shaders
-Shaders plugin allows to experiment with GLSL shaders (currently only fragment shaders similar to [ShaderToy](http://www.shadertoy.com).
+Introduces basic concepts of GLSL shaders in Possumwood, via a simple setup displaying a rotating car. Its model is loaded from an `.obj` file, converted to an OpenGL Vertex Buffer Object and displayed using a combination of a vertex and a fragment shader.
+
