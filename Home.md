@@ -10,3 +10,10 @@ Wiki pages for Possumwood are intended primarilly for tutorials and code example
 
 Introduces basic concepts of GLSL shaders in Possumwood, via a simple setup displaying a rotating car. Its model is loaded from an `.obj` file, converted to an OpenGL Vertex Buffer Object and displayed using a combination of a vertex and a fragment shader.
 
+<div style="clear: both"></div>
+
+## [Skybox](Skybox)
+
+<img src="skybox.png" align="right" width="150">
+
+A simple GLSL skybox setup, using fragment shader and the `background` node (based on [gluUnProject](https://www.khronos.org/registry/OpenGL-Refpages)) to render a background quad with spherically-mapped texture.
