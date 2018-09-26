@@ -60,7 +60,7 @@ This will explicitly visualise the value of the P attribute, on a quad in the wo
 
 ![alt text](opengl/02_skybox/world_space_quad.png "World space coloured quad")
 
-Finally, to turn the quad into a "background plane", we need it to simply not respect the camera transformation. This effectively makes the quad follow the window coordinates, with `[0,0]` at the bottom left of the screen and `[1,1]` at top right. To do that, we simply use the P value directly as `gl_Position` in the vertex shader:
+Finally, to turn the quad into a "background plane", we need it to simply not respect the camera transformation. This effectively makes the quad follow the window coordinates, with `[-1,-1]` at the bottom left of the screen and `[1,1]` at top right. To do that, we simply use the P value directly as `gl_Position` in the vertex shader:
 
 ```
 #version 130
