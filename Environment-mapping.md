@@ -14,7 +14,7 @@ As a starting point, we will import the setups from previous tutorials using the
 
 ![alt text](opengl/03_envmap/initial_state.png "Initial state")
 
-For the specific purposes of this tutorial, let's modify this setup to use the teapot model instead of the car model, change the background to `examples/hdrihaven_envmaps/rathaous_8k.png` and change the source code of the vertex shader of the model to remove the transformation required for the car model:
+For the specific purposes of this tutorial, let's modify this setup to use the teapot model instead of the car model, change the background to `examples/hdrihaven_envmaps/rathaus_8k.png` and change the source code of the vertex shader of the model to remove the transformation required for the car model:
 
 ```
 #version 130
