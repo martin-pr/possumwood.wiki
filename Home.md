@@ -31,3 +31,9 @@ Environment map is a simple technique to approximate reflective surfaces in GLSL
 <img src="wireframe.png" align="right" width="150">
 
 Most implementation of OpenGL 4 remove the ability to influence the width of lines using the classical `glLineWidth` call. This tutorial describes in detail how to achieve a similar effect (and much more) using a geometry shader, by rendering each line as a camera-facing polygon strip.
+
+## [PN Triangles Tesselation using a geometry shader](Geometry-Shader-Tessellation-using-PN-Triangles)
+
+<img src="pn_triangles.png" align="right" width="150">
+
+Implementation of [Curved PN Triangles](https://alex.vlachos.com/graphics/CurvedPNTriangles.pdf) tessellation technique, presented by Alex Vlachos on GDC 2011. This method tessellates input triangles using solely their vertex positions and normals (independently of the mesh topology) in a geometry shader.
