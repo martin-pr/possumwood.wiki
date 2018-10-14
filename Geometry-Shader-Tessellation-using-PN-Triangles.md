@@ -3,7 +3,7 @@
 
 A [number of subdivision surface techniques exist](https://en.wikipedia.org/wiki/Subdivision_surface), many with direct applications and implementations in computer graphics. Modern OpenGL pipeline even includes specific [Tessellation shaders](https://www.khronos.org/opengl/wiki/Tessellation), addressing surface refining in hardware.
 
-In this tutorial, we will have a look at one specific technique, [**Curved PN Triangles**](https://alex.vlachos.com/graphics/CurvedPNTriangles.pdf), introduced by *Alex Vlachos, et al.* on GDC 2001 [1].
+In this tutorial, we will have a look at one specific technique, [**Curved PN Triangles**](https://alex.vlachos.com/graphics/CurvedPNTriangles.pdf), introduced by *Alex Vlachos, et al.* on I3D 2001 [1].
 
 ![alt text](opengl/pn_triangles/pn_initial_image.png "PN Triangles illustration")
 
