@@ -6,4 +6,5 @@
 - [GLSL Wireframe Geometry Shader](Wireframe-using-a-Geometry-Shader)
 - [GLSL PN Triangles Tesselation](Geometry-Shader-Tessellation-using-PN-Triangles)
 - [Infinite Ground Plane](Infinite-ground-plane-using-GLSL-shaders)
+- [Phong lighting and shading](Phong-Lighting-Model)
 
