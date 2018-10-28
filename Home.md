@@ -44,8 +44,8 @@ Implementation of [Curved PN Triangles](https://alex.vlachos.com/graphics/Curved
 
 Infinite ground plane, implemented using a single polygon and simple fragment shader "raytracing" against a plane with _Y=0_.
 
-## [Phong reflectance and shading models](Phong-Lighting-Model)
+## [Phong reflectance model and Phong shading](Phong-Lighting-Model)
 
 <img src="phong.png" align="right" width="150">
 
-The [Phong reflection model](https://en.wikipedia.org/wiki/Phong_reflection_model), and [Phong shading](https://en.wikipedia.org/wiki/Phong_shading) are two basic models of light behaviour in computer graphics. This tutorial explains their function, and provides a step-by-step implementation in GLSL, using a single orbiting light as the lightsource.
+The [Phong reflectance model](https://en.wikipedia.org/wiki/Phong_reflection_model), and [Phong shading](https://en.wikipedia.org/wiki/Phong_shading) are two basic models of light behaviour in computer graphics. This tutorial explains their function, and provides a step-by-step implementation in GLSL, using a single orbiting light as the lightsource.
