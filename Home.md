@@ -63,7 +63,7 @@ The [Phong reflectance model](https://en.wikipedia.org/wiki/Phong_reflection_mod
 
 ## Image manipulation
 
-### [Image loading and display](Image-Loading-and-Display)
+### [Image loading and display](Images-Loading-and-Display)
 
 <img src="image_loading.png" align="right" width="150">
 

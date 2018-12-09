@@ -10,4 +10,4 @@
 
 **Image Tutorials**
 
-- [Image loading and display](Image-Loading-and-Display)
+- [Image loading and display](Images-Loading-and-Display)
