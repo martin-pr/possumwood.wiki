@@ -1,0 +1,1 @@
+This tutorial introduces the concept of [expression evaluation](https://en.wikipedia.org/wiki/Expression_(computer_science)) on image data, using Possumwood's [ExprTk](https://github.com/ArashPartow/exprtk) integration. The example we will implement will simply adjust the brightness and contrast of an image loaded from disk.
