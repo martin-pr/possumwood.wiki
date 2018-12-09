@@ -8,3 +8,6 @@
 - [Infinite Ground Plane](Infinite-ground-plane-using-GLSL-shaders)
 - [Phong reflectance and shading](Phong-Lighting-Model)
 
+**Image Tutorials**
+
+- [Image loading and display](Image-Loading-and-Display)
