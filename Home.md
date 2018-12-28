@@ -68,3 +68,9 @@ The [Phong reflectance model](https://en.wikipedia.org/wiki/Phong_reflection_mod
 <img src="image_loading.png" align="right" width="150">
 
 This tutorial introduces basic concepts of image manipulation in Possumwood, and a simple shader-based OpenGL setup to display a texture in the scene.
+
+### [Image expressions](Image-Generation-by-Expression)
+
+<img src="image_expr.png" align="right" width="150">
+
+Generating and manipulating an image using an expression offers a huge amount of flexibility. This tutorial shows the use of a simple per-pixel expression operator, using the [ExprTk syntax](https://github.com/ArashPartow/exprtk).

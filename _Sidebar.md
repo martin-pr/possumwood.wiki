@@ -11,3 +11,4 @@
 **Image Tutorials**
 
 - [Image loading and display](Images-Loading-and-Display)
+- [Image expressions](Image-Generation-by-Expression)
