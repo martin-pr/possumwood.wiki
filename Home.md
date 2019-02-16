@@ -4,6 +4,17 @@ Wiki pages for Possumwood are intended primarilly for tutorials and code example
 
 # Tutorials
 
+## Basics
+
+### [Lua integration](Lua-Basics)
+
+<img src="lua.png" align="right" width="150">
+
+This tutorial introduces the [Lua](https://en.wikipedia.org/wiki/Lua_(programming_language)) integration of Possumwood, using a simple example of an addition node.
+
+<div style="clear: both"></div>
+
+
 ## OpenGL and rendering
 
 ### [GLSL turntable](Basics-of-GLSL-in-Possumwood)
