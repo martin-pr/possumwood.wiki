@@ -2,6 +2,8 @@ Welcome to the Possumwood wiki pages!
 
 Wiki pages for Possumwood are intended primarilly for tutorials and code examples. Please feel free to contribute!
 
+**Unfortunately, this wiki page is not kept up to date with the development of the codebase - it takes a huge amount of effort to write tutorials that takes time from development. Any help would be appreciated!**
+
 # Tutorials
 
 ## Basics
